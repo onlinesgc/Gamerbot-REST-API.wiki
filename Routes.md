@@ -27,3 +27,29 @@ Example JSON body
 ```
 Payload:
 The payload is going to be a PNG picture
+
+### api.sgc.se/public_api/get/config - POST
+
+Returns the frame config. This will come with all frames available and their names.
+
+Required JSON:
+* guildId : string - The guild you want the frame config for. SGC frames is under "516605157795037185"
+
+Example JSON body
+```json
+"guildId":"516605157795037185"
+```
+
+Payload
+```
+[
+    ...,
+    {
+        "name": "default",
+        "frameLink": "https://api.sgc.se/public_api/frame/get/516605157795037185/0",
+        "path": "graphics/frames/BackrundsFrame0.png",
+        "id": 0
+    },
+    ...,
+]
+```
