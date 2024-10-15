@@ -17,13 +17,13 @@ Optional JSON:
 * force: boolean - force it to generate, and not take it from the cache.
 
 Example JSON body
-`json
+```json
     "userid": "249653220534779905",
     "frame_id": "0",
     "hex_color": "#ffffff",
     "username": "lukas",
     "level": "500",
     "xp_percentage": 50
-`
+```
 Payload:
 The payload is going to be a PNG picture
