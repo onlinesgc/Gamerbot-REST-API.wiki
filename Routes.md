@@ -41,7 +41,7 @@ Example JSON body
 ```
 
 Payload
-```
+```json
 [
     ...,
     {
@@ -53,3 +53,4 @@ Payload
     ...,
 ]
 ```
+
