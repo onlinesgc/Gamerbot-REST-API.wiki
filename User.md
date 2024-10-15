@@ -1,6 +1,6 @@
 # User API
 
-### https://api.sgc.se/public_api/user/<userid> GET
+### api.sgc.se/public_api/user/<userid> GET
 
 Get public information about users in SGC.
 
