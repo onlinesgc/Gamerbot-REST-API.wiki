@@ -18,12 +18,14 @@ Optional JSON:
 
 Example JSON body
 ```json
+{
     "userid": "249653220534779905",
     "frame_id": "0",
     "hex_color": "#ffffff",
     "username": "lukas",
     "level": "500",
     "xp_percentage": 50
+}
 ```
 Payload:
 The payload is going to be a PNG picture
@@ -37,7 +39,9 @@ Required JSON:
 
 Example JSON body
 ```json
+{
 "guildId":"516605157795037185"
+}
 ```
 
 Payload
