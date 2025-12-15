@@ -48,3 +48,5 @@ frames: [
 ]
 ```
 
+Link: https://api.sgc.se/public_api/frame/config
+
