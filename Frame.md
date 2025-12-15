@@ -37,6 +37,7 @@ Returns the frame config. This will come with all frames available and their nam
 
 Payload
 ```json
+{
 frames: [
     ...,
     {
@@ -46,6 +47,7 @@ frames: [
     },
     ...,
 ]
+}
 ```
 
 Link: https://api.sgc.se/public_api/frame/config
