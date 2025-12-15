@@ -21,3 +21,5 @@ Example Payload:
     ]
 }
 ```
+
+Example URL: https://api.sgc.se/public_api/user/249653220534779905
